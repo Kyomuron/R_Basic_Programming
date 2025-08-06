@@ -1,0 +1,33 @@
+---
+title: ""
+date: "`r Sys.Date()`"
+output:
+  rmdformats::downcute:
+    self_contained: true
+    default_style: "light"
+    downcute_theme: "default"
+---
+
+
+```{r setup, include=FALSE}
+## Global options
+knitr::opts_chunk$set(cache = TRUE)
+```
+
+# 四則演算
+## 足し算
+```{r}
+1 + 1
+```
+
+## 引き算
+```{r}
+3 - 1
+```
+
+# パッケージの読み込み
+```{r}
+library(tidyverse)
+```
+
+
